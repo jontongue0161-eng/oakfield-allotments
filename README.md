@@ -1,4 +1,4 @@
 # Oakfield Allotment Club
 
 The water is turned on from 1 April.
-Plot fee: 20 pounds a year.
+Plot fee: 25 pounds a year.
